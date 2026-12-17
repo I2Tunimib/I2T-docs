@@ -153,6 +153,7 @@ const sidebars = {
             "technical-manual/frontend/thunk",
           ],
         },
+        "technical-manual/automated-testing",
       ],
     },
   ],
